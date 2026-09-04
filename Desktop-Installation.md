@@ -1,7 +1,5 @@
 # Desktop Installation
 
-> **v7.0.0 launch-dependent page.** The Windows installer does not exist in the v6.4.9 stabilization package. Final commands, screenshots, installation paths, upgrade behavior, and uninstall instructions must be verified against the actual v7.0.0 artifact before this page is marked complete.
-
 ## Planned Desktop profile
 
 The launch plan is a normal Windows single-user application experience:
