@@ -1,0 +1,1 @@
+This project was vibe coded using model GPT-5.6 Sol. Use this code package at your own risk.
