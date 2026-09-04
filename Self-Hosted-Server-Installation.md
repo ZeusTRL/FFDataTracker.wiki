@@ -1,7 +1,5 @@
 # Self-Hosted Server Installation
 
-> **v7.0.0 launch-dependent page.** Docker/Docker Compose packaging is part of the v7.0.0 launch work and is not present in the v6.4.9 stabilization package. Do not treat the examples below as final deployment commands.
-
 ## Planned Server profile
 
 The Self-Hosted profile is intended to provide:
